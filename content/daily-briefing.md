@@ -1,62 +1,60 @@
 ---
-title: Daily Briefing. November 9, 2026
+title: Daily Briefing. December 5, 2026
 emoji: 📅
 category: tools
-updated: 2026-11-09
+updated: 2026-12-05
 ---
 
 ## Calendar
 
-Nothing on your Google or Outlook calendar for today, Monday, November 9. Coming up: Crouch Group golf Tuesday 11/10 (tee sheet due today), Holden Group Round 2 Wednesday 11/11, and your Delta flight TPA to SLC Wednesday 11/11 (confirmation JNZ7XP, return SLC to DTW to TPA on Sunday 11/15).
+Nothing on the calendar today (Saturday, Dec 5). Neither Google Calendar nor Outlook shows any events.
 
-## Email: Personal / Client
+## Email — Personal/Client
 
-Faust Wertz has 5 tee times starting at 8:10 for Saturday, November 14 and asked you to let him know by tomorrow (Tuesday) if you want to play.
-
-Dale Ott (Vitil) sent a "Dale Ott / Vitil and Southbay" meeting invite on Sunday; you already accepted it. Check the invite for the date and time, since nothing is on today's calendar.
-
-Crouch Group golf for Tuesday 11/10 has 40 players and no waitlist; Hank Manalli replied that he is playing the blue tees. The actual tee sheet is due to be sent today.
-
-Golf Genius: Holden Group Round 2 tee sheet is out for Wednesday 11/11 (Bill R added, Jim Billings out), and Bob Balow sent a second revision of the Friday 11/13 tee sheet (Castafero out, Hancock in as proxy).
-
-Cool Today emailed an invoice for $724.80 for recent service at 4261 Marlowe, sent to your CPA address and still unread.
-
-Dropbox weekly digest: Christine added the amended Cedar Valley White Ranch LC document and the 2026 Annual Report to your shared folders on 11/5.
-
-Your November American Express statement is ready and flags important notices to review.
+- **Marcus Newton (Florida Eye Associates / ASC of Brevard)** (read): wants to talk with you about a potential sale/buy-in to the surgery center by the new partner, Dr. Barron. A PDF is attached. He also wrote earlier on the "FEA Accounting" thread. **Ask:** set up a call.
+- **PAC formation (Parker Copeland, Carroll & Co. CPAs, Tallahassee)** (read): the state forms are attached: Statement of Organization (DS-DE 5), treasurer and deputy appointments (DS-DE 6) and registered agent (DS-DE 41). **Ask:** you sign all of them as Chair and Registered Agent, and Mackenzie signs her treasurer form. Tiffany Walden replied that she has added her team to get the documents signed.
+- **Dale Ott: tax returns for the loan** (unread, Dec 3): **asked you to email** his 2024 personal return plus the 2023 and 2025 Vitil returns. He is also asking Bethany White (AccountingDepartment.com) for the latest quarterly report for the same loan.
+- **Garrett VonEye (Echelon Bank, SBA lending), Dale's loan**: he can't find the Dropbox link and asked whether he is meant to have access. He also asked what coverage Dale currently has on the home. On life insurance ($750K + $50K), he confirmed that Echelon does not need to be the beneficiary.
+- **Home transfer, Dale and Kathy to Nick Seiders (Jill Bowen, Shumaker)** (unread): the revised deed is out, and Dale says it looks correct. Signing is the next step. The gift-tax return (Form 709) will be in your court.
+- **Kathy Seiders (Vitil)**: Dale's 2026 health insurance reimbursement of $5,450.52 was wired this week and will show as a code on his next paycheck. FYI for payroll and W-2 treatment.
+- **Bill Harvey, Allied Molded (SBA/Trenam)**: the Trenam paralegal sent the requested payment history and payoff showing how the condo and asset liquidation proceeds were applied (principal, interest and fees). You'll need it for the capital gains analysis.
+- **Elizabeth Adorjan (Rumbling Bald Real Estate)**: Tiffany's 1031-exchange specialist is supposed to contact her but hasn't yet. **Ask:** when you and Mary Ann will next be in Lake Lure to see homes; she is planning a trip after Christmas around your dates. Mary Ann also forwarded a list of 3BR/3BA listings up to $1.7M and asked for dates for the North Carolina drive. Elizabeth's Dec 3 follow-up on the LLC purchaser structure and her note on questions for LLC counsel are still unread.
+- **FL DBPR (CPE reporting)** (read): the reply only confirms your 11/30 assistance call about 2022–2024 CPE appearing in the 7/1/2026–6/30/2028 period. Your renewed license and wallet card (AC0010443) also arrived Dec 4. **Ask:** check that CPE on MyFloridaLicense looks right now.
+- **BILL.com**: Vitil Solutions received your invoice #6116 for $2,200.
 
 ## Industry News
 
-**Checkpoint (Thomson Reuters).** Today's Checkpoint News (11/9) leads with several stories, all of which link to full Checkpoint articles.
+**Checkpoint (Thomson Reuters).** The daily news for Dec 4, the weekly roundup and the Five-Minute Tax Briefing preview all arrived. Highlights:
+- *IRS launches Federal Scholarship Tax Credit SGO portal.* The IRS opened an online portal for scholarship-granting organizations and released payroll guidance so employers can prepare for the new federal scholarship tax credit starting in 2027. Worth flagging for charitably minded clients. [Read](https://checkpoint.riag.com/app/doc?id=I8e277f10ef1911f19a5eef1086f1c692&feature=tnews&nlEmailId=Art-RIA-261204)
+- *CPAs seek flexibility on small Saver's Match contributions.* The AICPA asked Treasury and the IRS to reduce the steps savers must take to receive Saver's Match deposits and to let plans set minimum acceptance thresholds. [Read](https://checkpoint.riag.com/app/doc?id=I1e645a30ee7a11f18768982dce92026e&feature=tnews&nlEmailId=Art-RIA-261204)
+- *Congress clears tax relief bill in energy package.* The bill sent to the President would exclude damages received on account of sexual acts or contact from gross income. [Read](https://checkpoint.riag.com/app/doc?id=I58556ef0ef4211f182a7c01b988616db&feature=tnews&nlEmailId=Art-RIA-261204)
+- Also: the AICPA released its 2026 Audit and Accounting Guides (broker-dealers, revenue recognition, state and local governments). [Read](https://checkpoint.riag.com/app/doc?id=I5755a6a0ef4c11f188208124ddb5cc68&feature=tnews&nlEmailId=Art-RIA-261204) A chiropractor got 15 months and $1.7M restitution for an abusive trust/charitable-foundation shelter that hid $4.1M of income. [Read](https://checkpoint.riag.com/app/doc?id=I9c981660ef4911f1872bb8408bd9d553&feature=tnews&nlEmailId=Art-RIA-261204) The weekly edition surveys Public Law 86-272 developments, and the Five-Minute Briefing (No. 2026-23) leads with the IRS explaining the "right to finality" under the Taxpayer Bill of Rights.
 
-- [AICPA Auditing Standards Board targets Q1 2027 exposure draft on going concern](https://checkpoint.riag.com/app/doc?id=I3cfb04b0da1811f1b6bfd5ff33185bef&feature=tnews&nlEmailId=Art-RIA-261109). The ASB is revising its going concern standard to align more closely with international standards, with an exposure draft expected in the first quarter of 2027.
-- [Tax experts see 2027 pressures mounting after midterm shakeup](https://checkpoint.riag.com/app/doc?id=Ib60678f0d94e11f19fa2916f10811a22&feature=tnews&nlEmailId=Art-RIA-261109). In an EY webcast, specialists said tax professionals face a fast-moving federal and state landscape as affordability demands collide with congressional turnover, tax-related ballot measures and tight state revenues.
-- [Atkins' SEC moves into crosshairs with Democrats set to take committee gavels](https://checkpoint.riag.com/app/doc?id=Ic6fa8360da1911f195acf9817c4afe6c&feature=tnews&nlEmailId=Art-RIA-261109). Democrats won back both chambers and will chair key committees overseeing the SEC next year, so expect sharper scrutiny.
-- [Top House Democrat on trade committed to reversing "unjustified" tariffs](https://checkpoint.riag.com/app/doc?id=I692feb00da2111f1bcbfec1cd5ef14c4&feature=tnews&nlEmailId=Art-RIA-261109). Rep. Richard Neal, expected to regain the Ways and Means chairmanship, said he intends to reverse the tariffs and "backroom deals" on trade.
-- [FASB uses AI to search the rulebook but won't release it publicly yet](https://checkpoint.riag.com/app/doc?id=I4a2e28b0d9f511f1948ad16c7bd39bff&feature=tnews&nlEmailId=Art-RIA-261109). FASB worries chatbot interpretations could muddy the authoritative standards.
-- [Accounting quirk lets buyers post losses on deals that go well](https://checkpoint.riag.com/app/doc?id=I045e4730da1211f1a8dbd5f6b6c0feed&feature=tnews&nlEmailId=Art-RIA-261109). Advisers to rulemakers call the earnout rule backward and disagree on whether to rewrite it or only improve disclosure.
-- Also in Federal News: KPMG's $224.5 million settlement with SVB investors, SEC staff updated crypto asset classification FAQs, and a Colorado bankruptcy ruling on an accountant's challenge to a debt discharge.
+**Accounting Today** (Dec 4 Daily Briefing):
+- *Senate Democrats question Nvidia's accounting and tax reporting.* Sens. Wyden and Warren accuse Nvidia of changing its financial and tax reporting in ways that obscure sales of advanced chips to China.
+- *M&A roundup.* Forvis Mazars acquires Health Financial Systems, Aprio adds Firley, Moran, Freer & Eassa (entering energy), and Sorren acquires Flaherty Salmin.
+- *Form 6765 Section G.* More detailed R&D credit reporting applies starting with the 2026 tax year, so expect more documentation for R&D clients this season.
 
-Checkpoint's Five-Minute Tax Briefing preview (issue 2026-22) also arrived, led by an IRS reminder urging paid tax return preparers to renew their PTINs.
+**CPA Trendlines / CPA Trendlines Academy.** The Academy is promoting 8 live year-end webinars (ethics, tax, IRS practice, retirement plans), which is useful if you need hours before 12/31. CPA Trendlines also sent an offer for Sy Goldberg's guide to the new retirement distribution rules (Dec 3). No editorial news.
 
-**CPA Practice Advisor.** The CPE piece "6 Critical Tech Tips for 2027" looks at workflow technology that reduces manual processing as firms absorb higher return volumes in tax season. Friday's payroll newsletter led with "6 Year-End Financial Tips" and a piece on the "couch economy." A partner webinar, "The AI-Powered Attacker," runs November 18.
+**CPA Practice Advisor.** Only a sponsored message (.cpa domain names) came in the last 24–48h, with no news content.
 
-**NATP.** This week's session is Year-End Tax Planning for Individuals (help clients save before Dec. 31). Next week: Real-World Digital Asset Reporting on Form 1099-DA. Also coming up: Assisting Ministers with Tax Issues.
+**NATP.** NATP is promoting a five-webinar Form 1040 series (16 CPE, 35% off) starting Jan 5. It also sent a StanfordTax product update (Dec 3) saying tax-software sync with Drake, ProConnect, Lacerte and CCH Axcess arrives by the end of December.
 
-**CPA Trendlines.** Only promotional mail: a two-volume set of "202 Questions Every CPA Firm Leader Should Know" by Ed Mendlowitz, and a vendor follow-up on David Podell's defined benefit plan webinar. No news digest in the last 24 to 48 hours.
-
-**Accounting Today, Drake / Taxing Subjects:** nothing new in the last several days.
+**Drake Software / Taxing Subjects.** Nothing new in the last 48 hours.
 
 ## Tasks
 
-No open Todoist tasks are due today and nothing is overdue.
+Nothing is newly due today, but Todoist shows 12 overdue items, mostly from Nov 15. The work items to clear first are **Chantel QuickBooks**, **Work on Master class** and the recurring **Weekly catch-up with Max** on current and upcoming jobs. Personal: gym, the daily 30 minutes on the drive (west-side wall), the garage-to-storage-unit run (grab the GX backseat liner), cleaning the GX 460 and the bedroom, Best Buy, and Green Giant vegetables (2-for-1). Consider rescheduling or deleting the stale ones so the list reflects reality.
 
 ## Focus for Today
 
-A light calendar is a gift in busy season's run-up. Use the open time to clear the Cool Today invoice and the Cedar Valley / Annual Report items from Dropbox, and reply to Faust about Saturday golf so it is off your plate before tomorrow.
+It's a quiet Saturday with no meetings, which makes it a good window to clear the three loose client threads: sign and return the PAC forms, send Dale the three tax returns he needs for the Echelon loan, and reply to Marcus Newton with call times about the ASC buy-in. That's about 30 minutes of work that unblocks three other people.
 
 ## AI Tip
 
-When you paste a long client email thread into Claude, ask for "the open questions, who owns each, and the deadline" instead of a general summary. You get an action list you can drop straight into your task manager.
+**Give Claude the "definition of done."** When you hand off a task (a client email, a memo, a workpaper review), end the prompt with a short checklist of what the finished product must contain. For example: "Done means: cites the code section, states the client's dollar exposure, under 200 words, ends with one clear ask." The model checks its own draft against the list, which cuts down on back-and-forth.
 
-A PDF version of this briefing was also saved as daily-briefing-2026-11-09.pdf in the AgentHub folder.
+---
+
+*A PDF version of this briefing was also saved to the AgentHub folder as `daily-briefing-2026-12-05.pdf`.*
